@@ -65,4 +65,4 @@ Now try to add a second sensor to your workspace because you will need it for th
 
 Click the deploy button on top and your node red editor is ready to go!
 
-[next part: Connecting a sensor](https://github.com/SanderVanderlinden/Parking/wiki/Connect-with-Watson-IBM)
+[Next part: Connecting a sensor](https://github.com/SanderVanderlinden/Parking/wiki/Connect-with-Watson-IBM)
