@@ -7,7 +7,7 @@ When you go to Catalog -> Starter kits -> Internet of Things Platform Starter, y
 [[images/images]]
 
 ## IBM Watson
-When your app is created click the top left hamburger sign and select resource list.
+When your app is created click the top left drop down menu and select resource list.
 Under the tab Cloud Foundry Services you will find <yourname>-iotf-service. Click on the name and you will find a screen where you can launch your IBM Watson IoT Platform. You will find a screen like this: 
 
 [[images/twee]]
@@ -25,7 +25,7 @@ Now you should see something like this:
 [[images/vier]]
 
 ## Node-RED
-Now lets go back to cloud.ibm.com -> resource list -> Cloud Foundry Apps -> <yourprojectname>. On top off this page you will find a link "Visit App URL". A new window will open 
+Now lets go back to cloud.ibm.com -> resource list -> Cloud Foundry Apps -> <yourprojectname>. At the top of this page you will find a link "Visit App URL". Click this link and a new window will open.
 
 [[images/vijf]]
 
@@ -35,20 +35,20 @@ If you click on "Go to your Node-RED flow editor" and fill in username and passw
 [[images/zes]]
 
 In this editor we will try to communicate between our different devices and services we want to provide (for example a website).
-On the top right corner klik the "+" to start a new flow, an empty workspace will appear. On the left under input drag the node ibmiot on your screeen, double click this and a screen will pop on. Edit the settings as follows: 
+On the top right corner click the "+" to start a new flow, an empty workspace will appear. Drag the node ibmiot (you'll find this at the left side of your screen) on your flow, double click it and a screen will pop up. Edit the settings as follows: 
 
 [[images/zeven]]
 
 Click done -> under the function tab you can drag in a function node -> connect the IBM IoT input node with our function node -> double click the function node and replace the text with following text: "return{payload : msg.payload.d["distanceS1 (cm)"]};".
 
 
-Now drag in a switch node under function -> connect this one with your function node -> double click the switch -> give it a name -> open the drop down menu where the symbol == stands -> click the "<" sign -> choose number -> fill in the distance when your parking spot has to change to occupied (in this case we taken 7) -> click the "+ add" to add a new condition -> open the drop down menu and select "otherwise" then done. 
+Now drag in a switch node under function -> connect this one with your function node -> double click the switch -> give it a name -> open the drop down menu where the symbol == stands -> click the "<" sign -> choose number -> fill in the distance when your parking spot has to change to occupied (in this case we took 7) -> click the "+ add" to add a new condition -> open the drop down menu and select "otherwise" then done. 
 
 [[images/acht]]
 
 
 Now we want to add code for every condition: drag in two "template" nodes -> connect the top dot on the switch to one of the template nodes and the lower dot to the other node.
-Double click the top node -> change name to occupied -> change the code to " {"d":{"bezet1": "1"}} " -> hit done -> double click the bottom node -> change name to free -> change the code to " {"d":{"bezet1": "0"}} " -> hit done. 
+Double click the top node -> change name to occupied -> change the code to " {"d":{"taken1": "1"}} " -> hit done -> double click the bottom node -> change name to free -> change the code to " {"d":{"taken1": "0"}} " -> hit done. 
 
 [[images/negen]]
 
@@ -56,12 +56,12 @@ Now we can drag a join node in our workspace -> connect both template nodes to t
 
 [[images/tien]]
 
-We want to send our data back to our arduino device, to do that we have to drag in IBM IoT output node in. Connect it to the join node.
+We want to send our data back to our arduino device, to do so we have to drag in IBM IoT output node in. Connect it to the join node.
 double click the output node and fill in the settings as follows: 
 
 [[images/elf]]
 
-Now try to add a second sensor to your workspace because you will need it for the next part.
+**Now try to add a second sensor to your workspace because you will need it for the next part.**
 
 Click the deploy button on top and your node red editor is ready to go!
 
