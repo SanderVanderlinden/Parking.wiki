@@ -12,4 +12,4 @@ to setup your internet connection. read through it and fill in your own connecti
 
 For the next part, we'll need to work on Watson IBM platform. In order to send data from our sensors there over the internet, we need to set up some things on the platform, so it's open to receive our data. Let's go to the next part
 
-Next part: [Setup Watson](https://github.com/SanderVanderlinden/Parking/wiki/Setup-Watson)
+[Next part: Setup Watson](https://github.com/SanderVanderlinden/Parking/wiki/Setup-Watson)
