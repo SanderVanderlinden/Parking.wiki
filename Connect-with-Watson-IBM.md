@@ -19,6 +19,6 @@ Now, the sensors measure the time their ultrasonic soundwaves travel, then the d
 
 Watson IBM will return a JSON string, where the status of the parking spots is given. Our arduino will check the status of both parking spots he got from the cloud and will adjust the red and green leds according to the data it received. Our computer doesn't do anything anymore at this point and the process will keep on working when we unplug the arduino from our computer (given we connect it to another power supply).
 
-
+**Sources:**
 http://www.circuitbasics.com/arduino-basics-controlling-led/
 https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
