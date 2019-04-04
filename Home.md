@@ -13,6 +13,7 @@ For this project the following list of items is used (feel free to swap out some
 * A lot of wires and cables to connect everything
 
 ## Starting the project
+If you've never made an electric circuit before, [try to make one with the arduino and a single LED with this guide](http://www.circuitbasics.com/arduino-basics-controlling-led/):
 
 
 
