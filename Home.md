@@ -11,9 +11,35 @@ For this project the following list of items is used (feel free to swap out some
 * 2 red LED's
 * 2 green LED's
 * A lot of wires and cables to connect everything
+* 1 or more breadboards
 
-## Starting the project
+## setting up the project
+
 If you've never made an electric circuit before, [try to make one with the arduino and a single LED with this guide](http://www.circuitbasics.com/arduino-basics-controlling-led/):
 
+First download the Arduino IDE to ensure that you have the latest software version: https://www.arduino.cc/en/Main/Software.Then select your operating system and download the latest software release of the Arduino IDE.
 
+Firstly open the Arduino IDE
 
+Go to files and click on the preference in the Arduino IDE
+
+![](http://1.bp.blogspot.com/-OV1A_EMzm00/VnPsxvqxr_I/AAAAAAAAAuI/qlswMsf3Reo/s1600/preference.PNG)
+
+copy the below code in the Additional boards Manager
+
+_http://arduino.esp8266.com/stable/package_esp8266com_index.json_
+
+click OK to close the preference Tab.
+
+![](http://1.bp.blogspot.com/-u-opNqS4BiI/VnPuR5Pc5uI/AAAAAAAAAuU/wGg5PkYGE3M/s1600/board%2Bmanager.png)
+
+After completing the above steps , go to Tools and board, and then select board Manager
+
+![](http://1.bp.blogspot.com/-njmbyb_yr_U/VnPuv7WAjRI/AAAAAAAAAus/nj0gR7SyFuE/s1600/board%2Bmanager%2Bopen.PNG)
+
+Navigate to esp8266 by esp8266 community and install the software for Arduino.
+
+Close your Arduino IDE and open it again.
+Congratulations, your software is now installed :)
+
+## Connecting a sensor
