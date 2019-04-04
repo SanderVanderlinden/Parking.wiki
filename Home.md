@@ -5,10 +5,11 @@ Welcome to the Parking wiki!
 3. [Connecting two sensors](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-two-sensors)
 4. [Connect with the internet](https://github.com/SanderVanderlinden/Parking/wiki/Connect-with-the-internet)
 
-# Smart parking
+# Smart parking with WATSON IBM
 
 This is a tutorial to simulate a small parking.
 For this project the following list of items is used (feel free to swap out some of these for similar objects): 
+* An account on Watson IBM
 * A computer
 * Raspberry Pi 3
 * Arduino ESP8266MOD
