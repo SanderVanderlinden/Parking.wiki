@@ -4,6 +4,8 @@ Welcome to the Parking wiki!
 2. [Connecting a sensor](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-a-sensor)
 3. [Connecting two sensors](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-two-sensors)
 4. [Connect with the internet](https://github.com/SanderVanderlinden/Parking/wiki/Connect-with-the-internet)
+5.
+6. [Connect with Watson IBM](https://github.com/SanderVanderlinden/Parking/wiki/Connect-with-Watson-IBM)
 
 # Smart parking with WATSON IBM
 
