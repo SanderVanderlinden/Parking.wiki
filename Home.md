@@ -42,4 +42,4 @@ Navigate to esp8266 by esp8266 community and install the software for Arduino.
 Close your Arduino IDE and open it again.
 Congratulations, your software is now installed :)
 
-## Connecting a sensor
+[next part: Connecting a sensor](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-a-sensor)
