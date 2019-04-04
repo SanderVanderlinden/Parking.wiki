@@ -21,4 +21,5 @@ Watson IBM will return a JSON string, where the status of the parking spots is g
 
 **Sources:**
 http://www.circuitbasics.com/arduino-basics-controlling-led/
+
 https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/
