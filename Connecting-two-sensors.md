@@ -24,3 +24,5 @@ Paste the code into your Arduino IDE and upload it to the Arduino.
 
 ### The result
 Now both sensors should work. Notice the trigger distance for both is different, because we coded it this way. try to play with the distances at which the led's change and play around with the code.
+
+[next part: Connect with the internet](https://github.com/SanderVanderlinden/Parking/wiki/Connect-with-the-internets)
