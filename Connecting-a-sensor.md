@@ -27,3 +27,4 @@ Now your circuit is complete, you can power it and upload some code to the ardui
 ### The code
 [Read through the following code](https://github.com/SanderVanderlinden/Parking/blob/master/connecting-a-sensor.txt), make sure that you understand it. Then paste it into your Arduino IDE and upload it to the Arduino. (upload by clicking the arrow button in the top left corner)
 
+[next part: Connecting two sensors](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-two-sensors)
