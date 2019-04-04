@@ -18,4 +18,9 @@ The ultrasonic sensor uses sonar to determine the distance to an object. Here’
     3. … the transmitter (echo pin) receives it.
 
 Connect the green led to pin D2 on your arduino, complete the circuit by connecting it back to the GND, use a resistor if needed (the arduino pins are 3.3V).
-Do the same thing for the red led to pin D3
+
+Do the same thing for the red led to pin D3.
+
+Now your circuit is complete, you can power it and upload some code to the arduino.
+
+Read through the following code, make sure that you understand it. Then paste it into your Arduino IDE and upload it to the Arduino. (upload by clicking the arrow button in the top left corner)
