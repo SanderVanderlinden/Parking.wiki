@@ -9,6 +9,8 @@ to send data from the two sensors to the IBM platform.
 
 Read through it and fill in your own connection details. Check the serial monitor to see if everything succeeded.
 
+The callback method hndles data received from the cloud, be sure to check this.
+
 ### The result
 
 Now, the sensors measure the time their ultrasonic soundwaves travel, then the data is transmitted to the arduino, where the distance is calculated with the measured time. The arduino checks if the data has changed to the prior loop and if the data has changed, the arduino sends the data to Watson IBM, where we process the data.
