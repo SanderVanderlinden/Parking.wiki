@@ -20,7 +20,7 @@ Now your circuit is complete, you can power it and upload some code to the ardui
 
 In order to omit the 2 sensors interfering with each other, there is some delay between the activation of these in the code.
 
-Paste it into your Arduino IDE and upload it to the Arduino.
+Paste the code into your Arduino IDE and upload it to the Arduino.
 
 ### The result
 Now both sensors should work. try to play with the distances at which the led's change and play around with the code.
