@@ -23,5 +23,5 @@ Do the same thing for the red led to pin D3.
 
 Now your circuit is complete, you can power it and upload some code to the arduino.
 
-Read through the following code, make sure that you understand it. Then paste it into your Arduino IDE and upload it to the Arduino. (upload by clicking the arrow button in the top left corner)
+[Read through the following code](https://github.com/SanderVanderlinden/Parking/blob/master/connecting-a-sensor.txt), make sure that you understand it. Then paste it into your Arduino IDE and upload it to the Arduino. (upload by clicking the arrow button in the top left corner)
 
