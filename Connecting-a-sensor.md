@@ -31,4 +31,6 @@ Now your circuit is complete, you can power it and upload some code to the ardui
 
 Now the red ledshould light up when the sensor detects something less than 4cm away, otherwise the green led should turn on.
 
+Also, data is printed to the serial monitor, which can be seen when opened in the IDE (Tools --> Serial Monitor)
+
 [next part: Connecting two sensors](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-two-sensors)
