@@ -1,6 +1,5 @@
 Welcome to the Parking wiki!
 
-**overview:**
 1. introduction and setup (you are on this page)
 2. [Connecting a sensor](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-a-sensor)
 3. [Connecting two sensors](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-two-sensors)
