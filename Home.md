@@ -23,7 +23,7 @@ For this project the following list of items is used (feel free to swap out some
 
 If you've never made an electric circuit before, [try to make one with the arduino and a single LED with this guide](http://www.circuitbasics.com/arduino-basics-controlling-led/):
 
-First download the Arduino IDE to ensure that you have the latest software version: https://www.arduino.cc/en/Main/Software.Then select your operating system and download the latest software release of the Arduino IDE.
+First download the Arduino IDE to ensure that you have the latest software version: [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software). Then select your operating system and download the latest software release of the Arduino IDE.
 
 Firstly open the Arduino IDE
 
