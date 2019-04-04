@@ -2,7 +2,7 @@
 ## IBM cloud
 First let's create an account on cloud.ibm.com .
 
-When you go to Catalog -> Starter kits -> Internet of Things Platform Starter, you can fill in your app name and select the lite pricing plan. Now press create. 
+When you go to Catalog -> Starter kits -> Internet of Things Platform Starter, you can fill in your app name and select the lite pricing plan. Now click create. 
 
 [[images/images]]
 
