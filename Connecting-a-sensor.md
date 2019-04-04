@@ -33,4 +33,4 @@ Now the red ledshould light up when the sensor detects something less than 4cm a
 
 Also, data is printed to the serial monitor, which can be seen when opened in the IDE (Tools --> Serial Monitor)
 
-[next part: Connecting two sensors](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-two-sensors)
+[Next part: Connecting two sensors](https://github.com/SanderVanderlinden/Parking/wiki/Connecting-two-sensors)
