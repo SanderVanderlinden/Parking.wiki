@@ -1,1 +1,21 @@
-placeholder
+## Connecting a sensor
+
+The next thing we'll do is making a circuit with a HC-SR04 Ultrasonic Sensor and 2 led's.
+
+The sensor has 4 pins:
+
+*   VCC: We connected this pin with a 5V pin on a raspberry Pi, feel free to connect this pin to another 5V power source.
+*   Trig : Connect this pin to the D0 pin on your arduino
+*   Echo: Connect this pin to the D1 pin on your arduino
+*   GND: Connect this pin to a GND pin on your arduino
+ 
+### How Does it Work?
+
+The ultrasonic sensor uses sonar to determine the distance to an object. Here’s what happens:
+
+    1. The transmitter (trig pin) sends a signal: a high-frequency sound.
+    2. When the signal finds an object, it is reflected and…
+    3. … the transmitter (echo pin) receives it.
+
+Connect the green led to pin D2 on your arduino, complete the circuit by connecting it back to the GND, use a resistor if needed (the arduino pins are 3.3V).
+Do the same thing for the red led to pin D3
